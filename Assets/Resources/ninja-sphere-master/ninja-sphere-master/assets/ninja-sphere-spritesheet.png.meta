@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: c224a4c40e36841408a8002b47292634
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1542812672775111609
+    second: ninja-sphere-spritesheet_0
+  - first:
+      213: 5277638424764911144
+    second: ninja-sphere-spritesheet_1
+  - first:
+      213: 4906635885187113949
+    second: ninja-sphere-spritesheet_2
+  - first:
+      213: 3702566025808715007
+    second: ninja-sphere-spritesheet_3
+  - first:
+      213: 8028248349703565198
+    second: ninja-sphere-spritesheet_4
+  - first:
+      213: 8520669072524106771
+    second: ninja-sphere-spritesheet_5
+  - first:
+      213: -3691390079674554888
+    second: ninja-sphere-spritesheet_6
+  - first:
+      213: 6123627439202402921
+    second: ninja-sphere-spritesheet_7
+  - first:
+      213: 3171158806941964151
+    second: ninja-sphere-spritesheet_8
+  - first:
+      213: -3784129159981190751
+    second: ninja-sphere-spritesheet_9
+  - first:
+      213: 5295638719144831917
+    second: ninja-sphere-spritesheet_10
+  - first:
+      213: 4630959297258135307
+    second: ninja-sphere-spritesheet_11
+  - first:
+      213: 909559955019187275
+    second: ninja-sphere-spritesheet_12
+  - first:
+      213: -5410749431926487092
+    second: ninja-sphere-spritesheet_13
+  - first:
+      213: -4648720475997229664
+    second: ninja-sphere-spritesheet_14
+  - first:
+      213: 4046339471485635817
+    second: ninja-sphere-spritesheet_15
+  - first:
+      213: -3332605121343388354
+    second: ninja-sphere-spritesheet_16
+  - first:
+      213: 3122368219216773152
+    second: ninja-sphere-spritesheet_17
+  - first:
+      213: -358959248455538350
+    second: ninja-sphere-spritesheet_18
+  - first:
+      213: -4694084603894791867
+    second: ninja-sphere-spritesheet_19
+  - first:
+      213: -5859795280011218691
+    second: ninja-sphere-spritesheet_20
+  - first:
+      213: 6086166316321730458
+    second: ninja-sphere-spritesheet_21
+  - first:
+      213: 4699148175902874533
+    second: ninja-sphere-spritesheet_22
+  - first:
+      213: 6806793471393459003
+    second: ninja-sphere-spritesheet_23
+  - first:
+      213: -5926204679230446903
+    second: ninja-sphere-spritesheet_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 770
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cb44c5c04d69ae0800000000000000
+      internalID: -1542812672775111609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 770
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e80196f20fd3940800000000000000
+      internalID: 5277638424764911144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 770
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd323c2575fd71440800000000000000
+      internalID: 4906635885187113949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 769
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc12c5fe28226330800000000000000
+      internalID: 3702566025808715007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 771
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f62bca6511a6f60800000000000000
+      internalID: 8028248349703565198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 771
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cd474806f7f3670800000000000000
+      internalID: 8520669072524106771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 770
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5e895c74c85ccc0800000000000000
+      internalID: -3691390079674554888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 770
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9628e7a26be7bf450800000000000000
+      internalID: 6123627439202402921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 770
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77790262228320c20800000000000000
+      internalID: 3171158806941964151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 770
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1bf1304921c7bc0800000000000000
+      internalID: -3784129159981190751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 772
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabae698b53ed7940800000000000000
+      internalID: 5295638719144831917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 607
+        width: 40
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f1d5ae1f8744040800000000000000
+      internalID: 4630959297258135307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 255
+        height: 767
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44c6d4c5f76f9c00800000000000000
+      internalID: 909559955019187275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 414
+        width: 8
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7006d1f0829e4b0800000000000000
+      internalID: -5410749431926487092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 252
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ada9186b5d6c7fb0800000000000000
+      internalID: -4648720475997229664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 78
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec0b869f4c772830800000000000000
+      internalID: 4046339471485635817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 125
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e350ead8c4530c1d0800000000000000
+      internalID: -3332605121343388354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 49
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02082643a51e45b20800000000000000
+      internalID: 3122368219216773152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 0
+        width: 15
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25967f22778b40bf0800000000000000
+      internalID: -358959248455538350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 17
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541883f4ce24bdeb0800000000000000
+      internalID: -4694084603894791867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 0
+        width: 15
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0bb664d33ddaea0800000000000000
+      internalID: -5859795280011218691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 0
+        width: 38
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fed40d408667450800000000000000
+      internalID: 6086166316321730458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab9d9b6e5ab63140800000000000000
+      internalID: 4699148175902874533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1
+        width: 28
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bead92996967e50800000000000000
+      internalID: 6806793471393459003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ninja-sphere-spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 0
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2263c1e34e1cda0800000000000000
+      internalID: -5926204679230446903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ninja-sphere-spritesheet_0: -1542812672775111609
+      ninja-sphere-spritesheet_1: 5277638424764911144
+      ninja-sphere-spritesheet_10: 5295638719144831917
+      ninja-sphere-spritesheet_11: 4630959297258135307
+      ninja-sphere-spritesheet_12: 909559955019187275
+      ninja-sphere-spritesheet_13: -5410749431926487092
+      ninja-sphere-spritesheet_14: -4648720475997229664
+      ninja-sphere-spritesheet_15: 4046339471485635817
+      ninja-sphere-spritesheet_16: -3332605121343388354
+      ninja-sphere-spritesheet_17: 3122368219216773152
+      ninja-sphere-spritesheet_18: -358959248455538350
+      ninja-sphere-spritesheet_19: -4694084603894791867
+      ninja-sphere-spritesheet_2: 4906635885187113949
+      ninja-sphere-spritesheet_20: -5859795280011218691
+      ninja-sphere-spritesheet_21: 6086166316321730458
+      ninja-sphere-spritesheet_22: 4699148175902874533
+      ninja-sphere-spritesheet_23: 6806793471393459003
+      ninja-sphere-spritesheet_24: -5926204679230446903
+      ninja-sphere-spritesheet_3: 3702566025808715007
+      ninja-sphere-spritesheet_4: 8028248349703565198
+      ninja-sphere-spritesheet_5: 8520669072524106771
+      ninja-sphere-spritesheet_6: -3691390079674554888
+      ninja-sphere-spritesheet_7: 6123627439202402921
+      ninja-sphere-spritesheet_8: 3171158806941964151
+      ninja-sphere-spritesheet_9: -3784129159981190751
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

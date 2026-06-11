@@ -1,0 +1,4173 @@
+fileFormatVersion: 2
+guid: f4ca6c55e58f3614b9ae4dd0e63a9a9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4303191543979922049
+    second: kenney_16x16_0
+  - first:
+      213: -7889619034694629360
+    second: kenney_16x16_1
+  - first:
+      213: -5363122318912848018
+    second: kenney_16x16_2
+  - first:
+      213: 2037656698929833510
+    second: kenney_16x16_3
+  - first:
+      213: 3115883903956806107
+    second: kenney_16x16_4
+  - first:
+      213: 6840579267667992027
+    second: kenney_16x16_5
+  - first:
+      213: 5794804880512316014
+    second: kenney_16x16_6
+  - first:
+      213: 8518347961001800616
+    second: kenney_16x16_7
+  - first:
+      213: 309220954627302748
+    second: kenney_16x16_8
+  - first:
+      213: -1730833230085635986
+    second: kenney_16x16_9
+  - first:
+      213: 1695038689121294642
+    second: kenney_16x16_10
+  - first:
+      213: 1788808190606465998
+    second: kenney_16x16_11
+  - first:
+      213: 2873704073066350491
+    second: kenney_16x16_12
+  - first:
+      213: 3806202732038423263
+    second: kenney_16x16_13
+  - first:
+      213: -9012824462840355300
+    second: kenney_16x16_14
+  - first:
+      213: -2482753342348217364
+    second: kenney_16x16_15
+  - first:
+      213: -5966088288873701882
+    second: kenney_16x16_16
+  - first:
+      213: -8693242499381017641
+    second: kenney_16x16_17
+  - first:
+      213: -1622992229011393904
+    second: kenney_16x16_18
+  - first:
+      213: 7572977846990364637
+    second: kenney_16x16_19
+  - first:
+      213: -4185680871647544745
+    second: kenney_16x16_20
+  - first:
+      213: 7330796945660231388
+    second: kenney_16x16_21
+  - first:
+      213: 8274078367926188178
+    second: kenney_16x16_22
+  - first:
+      213: -3013820661303367104
+    second: kenney_16x16_23
+  - first:
+      213: 8476294103152075439
+    second: kenney_16x16_24
+  - first:
+      213: -1146862603747179241
+    second: kenney_16x16_25
+  - first:
+      213: -1085038243515597073
+    second: kenney_16x16_26
+  - first:
+      213: -8997564346665002225
+    second: kenney_16x16_27
+  - first:
+      213: 5268426654288066297
+    second: kenney_16x16_28
+  - first:
+      213: 6402170886999628908
+    second: kenney_16x16_29
+  - first:
+      213: -9012703113450004083
+    second: kenney_16x16_30
+  - first:
+      213: 6958790835591801704
+    second: kenney_16x16_31
+  - first:
+      213: 3594998428167072618
+    second: kenney_16x16_32
+  - first:
+      213: -1663527430413250967
+    second: kenney_16x16_33
+  - first:
+      213: 5158016410756922297
+    second: kenney_16x16_34
+  - first:
+      213: 4958827319657827308
+    second: kenney_16x16_35
+  - first:
+      213: -4401246105725813348
+    second: kenney_16x16_36
+  - first:
+      213: 8131214317437500772
+    second: kenney_16x16_37
+  - first:
+      213: 3192952788768359340
+    second: kenney_16x16_38
+  - first:
+      213: 7890374194014574226
+    second: kenney_16x16_39
+  - first:
+      213: 7985739328734238366
+    second: kenney_16x16_40
+  - first:
+      213: -6527959513140841325
+    second: kenney_16x16_41
+  - first:
+      213: 2474001161906564773
+    second: kenney_16x16_42
+  - first:
+      213: 2276933097877205681
+    second: kenney_16x16_43
+  - first:
+      213: -6534915970828168476
+    second: kenney_16x16_44
+  - first:
+      213: -4517237767823550542
+    second: kenney_16x16_45
+  - first:
+      213: -4005403346889156647
+    second: kenney_16x16_46
+  - first:
+      213: -2709009411676482668
+    second: kenney_16x16_47
+  - first:
+      213: 1817471825570517698
+    second: kenney_16x16_48
+  - first:
+      213: -1034407492408667654
+    second: kenney_16x16_49
+  - first:
+      213: -4767684724895413304
+    second: kenney_16x16_50
+  - first:
+      213: 3197741785179810830
+    second: kenney_16x16_51
+  - first:
+      213: -1979113511482779702
+    second: kenney_16x16_52
+  - first:
+      213: 9145803867134622162
+    second: kenney_16x16_53
+  - first:
+      213: 2724679771756371272
+    second: kenney_16x16_54
+  - first:
+      213: 5770328370228910992
+    second: kenney_16x16_55
+  - first:
+      213: 8951833545757984296
+    second: kenney_16x16_56
+  - first:
+      213: -2321506082074993870
+    second: kenney_16x16_57
+  - first:
+      213: -5695055487895648177
+    second: kenney_16x16_58
+  - first:
+      213: -8624671543985837146
+    second: kenney_16x16_59
+  - first:
+      213: -2715457754184481357
+    second: kenney_16x16_60
+  - first:
+      213: -2800321493137356034
+    second: kenney_16x16_61
+  - first:
+      213: 2766432849846825770
+    second: kenney_16x16_62
+  - first:
+      213: 2946555508451447293
+    second: kenney_16x16_63
+  - first:
+      213: -2715634255217775232
+    second: kenney_16x16_64
+  - first:
+      213: 987446010874967602
+    second: kenney_16x16_65
+  - first:
+      213: 8856546007372092100
+    second: kenney_16x16_66
+  - first:
+      213: 3385618962828477678
+    second: kenney_16x16_67
+  - first:
+      213: -5937369543073374710
+    second: kenney_16x16_68
+  - first:
+      213: 1912109430134761588
+    second: kenney_16x16_69
+  - first:
+      213: 681081901530589154
+    second: kenney_16x16_70
+  - first:
+      213: 1582672495862174229
+    second: kenney_16x16_71
+  - first:
+      213: 6692046883887546928
+    second: kenney_16x16_72
+  - first:
+      213: 5234059578417013195
+    second: kenney_16x16_73
+  - first:
+      213: -857099235588266687
+    second: kenney_16x16_74
+  - first:
+      213: -3991372934281463267
+    second: kenney_16x16_75
+  - first:
+      213: -3582067019777857903
+    second: kenney_16x16_76
+  - first:
+      213: -933355748663326386
+    second: kenney_16x16_77
+  - first:
+      213: 6222770969850045510
+    second: kenney_16x16_78
+  - first:
+      213: -7387372550474825094
+    second: kenney_16x16_79
+  - first:
+      213: -7392145286228440350
+    second: kenney_16x16_80
+  - first:
+      213: 7240777340816671970
+    second: kenney_16x16_81
+  - first:
+      213: -4146380093131451196
+    second: kenney_16x16_82
+  - first:
+      213: -6652277164927524059
+    second: kenney_16x16_83
+  - first:
+      213: -2753510457118377768
+    second: kenney_16x16_84
+  - first:
+      213: -2678361641399540533
+    second: kenney_16x16_85
+  - first:
+      213: 7852217985183713484
+    second: kenney_16x16_86
+  - first:
+      213: 3315948259629815793
+    second: kenney_16x16_87
+  - first:
+      213: 6453896463912820570
+    second: kenney_16x16_88
+  - first:
+      213: 7264991376643043181
+    second: kenney_16x16_89
+  - first:
+      213: -5350468640592981224
+    second: kenney_16x16_90
+  - first:
+      213: -978498008016523028
+    second: kenney_16x16_91
+  - first:
+      213: 1171418878229223337
+    second: kenney_16x16_92
+  - first:
+      213: -5448948150398815590
+    second: kenney_16x16_93
+  - first:
+      213: -9089781374901534374
+    second: kenney_16x16_94
+  - first:
+      213: 6888917560582107036
+    second: kenney_16x16_95
+  - first:
+      213: -150227451767483282
+    second: kenney_16x16_96
+  - first:
+      213: 6899751452356178344
+    second: kenney_16x16_97
+  - first:
+      213: -6474129627316998247
+    second: kenney_16x16_98
+  - first:
+      213: 3225133279743136646
+    second: kenney_16x16_99
+  - first:
+      213: 5004426763245287073
+    second: kenney_16x16_100
+  - first:
+      213: 1103247568946108363
+    second: kenney_16x16_101
+  - first:
+      213: -1141166361963791834
+    second: kenney_16x16_102
+  - first:
+      213: 3725477234635923044
+    second: kenney_16x16_103
+  - first:
+      213: 4241485895228973243
+    second: kenney_16x16_104
+  - first:
+      213: -7460894918881708729
+    second: kenney_16x16_105
+  - first:
+      213: 6826210828570948340
+    second: kenney_16x16_106
+  - first:
+      213: 1988826106829118391
+    second: kenney_16x16_107
+  - first:
+      213: -2437764438655928031
+    second: kenney_16x16_108
+  - first:
+      213: 1470092115323316956
+    second: kenney_16x16_109
+  - first:
+      213: 3779975909531940221
+    second: kenney_16x16_110
+  - first:
+      213: 6647206195000505505
+    second: kenney_16x16_111
+  - first:
+      213: 8169824400556208239
+    second: kenney_16x16_112
+  - first:
+      213: -5523234130375408069
+    second: kenney_16x16_113
+  - first:
+      213: -5869827283861184077
+    second: kenney_16x16_114
+  - first:
+      213: -905387505108759595
+    second: kenney_16x16_115
+  - first:
+      213: -4981663152410124428
+    second: kenney_16x16_116
+  - first:
+      213: -4768022207755712897
+    second: kenney_16x16_117
+  - first:
+      213: 2568648634078265197
+    second: kenney_16x16_118
+  - first:
+      213: 3039084812696600837
+    second: kenney_16x16_119
+  - first:
+      213: -7900057107606558071
+    second: kenney_16x16_120
+  - first:
+      213: 919063748455585085
+    second: kenney_16x16_121
+  - first:
+      213: -4288624788187280143
+    second: kenney_16x16_122
+  - first:
+      213: 5222039904588761299
+    second: kenney_16x16_123
+  - first:
+      213: -687843077443465085
+    second: kenney_16x16_124
+  - first:
+      213: 1464300701780828533
+    second: kenney_16x16_125
+  - first:
+      213: 1636625708570968877
+    second: kenney_16x16_126
+  - first:
+      213: -3777341322124113030
+    second: kenney_16x16_127
+  - first:
+      213: 3837709413648803483
+    second: kenney_16x16_128
+  - first:
+      213: -5286462602113735564
+    second: kenney_16x16_129
+  - first:
+      213: 694231199458861387
+    second: kenney_16x16_130
+  - first:
+      213: -4584279665314184365
+    second: kenney_16x16_131
+  - first:
+      213: 4443043154233878718
+    second: kenney_16x16_132
+  - first:
+      213: -4886929394601925090
+    second: kenney_16x16_133
+  - first:
+      213: -6455679669478593183
+    second: kenney_16x16_134
+  - first:
+      213: -6243622148286026628
+    second: kenney_16x16_135
+  - first:
+      213: -5079580241419317206
+    second: kenney_16x16_136
+  - first:
+      213: 2391588653251671128
+    second: kenney_16x16_137
+  - first:
+      213: -6892030661679625282
+    second: kenney_16x16_138
+  - first:
+      213: 3983051459340683392
+    second: kenney_16x16_139
+  - first:
+      213: 5398990669929930769
+    second: kenney_16x16_140
+  - first:
+      213: 5229384716022422846
+    second: kenney_16x16_141
+  - first:
+      213: 5606092378994854973
+    second: kenney_16x16_142
+  - first:
+      213: 11402120399289841
+    second: kenney_16x16_143
+  - first:
+      213: -1520296286583910611
+    second: kenney_16x16_144
+  - first:
+      213: 3448735447147812269
+    second: kenney_16x16_145
+  - first:
+      213: 2575707550111435720
+    second: kenney_16x16_146
+  - first:
+      213: 6714972117603809137
+    second: kenney_16x16_147
+  - first:
+      213: 4746641243793660017
+    second: kenney_16x16_148
+  - first:
+      213: -8753058744106693146
+    second: kenney_16x16_149
+  - first:
+      213: 8969248328347742479
+    second: kenney_16x16_150
+  - first:
+      213: 7737342449200553910
+    second: kenney_16x16_151
+  - first:
+      213: -4961329217858225698
+    second: kenney_16x16_152
+  - first:
+      213: 2909690101116519779
+    second: kenney_16x16_153
+  - first:
+      213: 7793913853480747583
+    second: kenney_16x16_154
+  - first:
+      213: 1795357418999562534
+    second: kenney_16x16_155
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kenney_16x16_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1719
+        width: 226
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dac9c071ef744c0800000000000000
+      internalID: -4303191543979922049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1679
+        width: 81
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018cdd7f941728290800000000000000
+      internalID: -7889619034694629360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_2
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1696
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ffa3e7aac5295b0800000000000000
+      internalID: -5363122318912848018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1647
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62668e1c8f5374c10800000000000000
+      internalID: 2037656698929833510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1695
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9e3b8e6e7dd3b20800000000000000
+      internalID: 3115883903956806107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_5
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1695
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd904bd99e9eee50800000000000000
+      internalID: 6840579267667992027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_6
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1487
+        width: 50
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62f2ad26584b6050800000000000000
+      internalID: 5794804880512316014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_7
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1327
+        width: 258
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a37fa0a650473670800000000000000
+      internalID: 8518347961001800616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_8
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1679
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55eaa5e1d29a4400800000000000000
+      internalID: 309220954627302748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_9
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1679
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60cd4bf858daf7e0800000000000000
+      internalID: -1730833230085635986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_10
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1649
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2395e9105bcf58710800000000000000
+      internalID: 1695038689121294642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1649
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb5864629f13d810800000000000000
+      internalID: 1788808190606465998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_12
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1567
+        width: 17
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9786b001a271e720800000000000000
+      internalID: 2873704073066350491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_13
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1567
+        width: 18
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2854af73952d430800000000000000
+      internalID: 3806202732038423263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_14
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1663
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16237d27e30ce280800000000000000
+      internalID: -9012824462840355300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_15
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1663
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3bb644dfc7b8dd0800000000000000
+      internalID: -2482753342348217364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1651
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e901b9f42343da0800000000000000
+      internalID: -5966088288873701882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1651
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3c01e61066b5780800000000000000
+      internalID: -8693242499381017641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_18
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1651
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0927e8caa29f979e0800000000000000
+      internalID: -1622992229011393904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_19
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1651
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf53cd7a3f981960800000000000000
+      internalID: 7572977846990364637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_20
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1647
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75afc468c6979e5c0800000000000000
+      internalID: -4185680871647544745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1647
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdeb89a5bf83cb560800000000000000
+      internalID: 7330796945660231388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1631
+        width: 65
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298fbfb007e63d270800000000000000
+      internalID: 8274078367926188178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_23
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1633
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04aa7429312cc26d0800000000000000
+      internalID: -3013820661303367104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_24
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1633
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa22e16d398d1a570800000000000000
+      internalID: 8476294103152075439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_25
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1439
+        width: 194
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7154879c9868510f0800000000000000
+      internalID: -1146862603747179241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_26
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1631
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feef98f577b21f0f0800000000000000
+      internalID: -1085038243515597073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_27
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1631
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b1059d5ea322380800000000000000
+      internalID: -8997564346665002225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1619
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f63a06f0263d1940800000000000000
+      internalID: 5268426654288066297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_29
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1619
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cd5f6608419d850800000000000000
+      internalID: 6402170886999628908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_30
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1619
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8161c805427ce280800000000000000
+      internalID: -9012703113450004083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_31
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1619
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b61bd4567929060800000000000000
+      internalID: 6958790835591801704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_32
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1617
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b6cf6f50004e130800000000000000
+      internalID: 3594998428167072618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_33
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1617
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e8914ad96f9e8e0800000000000000
+      internalID: -1663527430413250967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1601
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb3dc4e894f49740800000000000000
+      internalID: 5158016410756922297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1583
+        width: 65
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb05ba9c2b41d440800000000000000
+      internalID: 4958827319657827308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_36
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1601
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d34235cf1abe2c0800000000000000
+      internalID: -4401246105725813348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_37
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1601
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dbe673750e7d070800000000000000
+      internalID: 8131214317437500772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_38
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1601
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca38127f4a5af4c20800000000000000
+      internalID: 3192952788768359340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_39
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1601
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296d523468d308d60800000000000000
+      internalID: 7890374194014574226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_40
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1601
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e961216fb9b03de60800000000000000
+      internalID: 7985739328734238366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_41
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1585
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394bb1fc8670865a0800000000000000
+      internalID: -6527959513140841325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_42
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1585
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae285de2fa655220800000000000000
+      internalID: 2474001161906564773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_43
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1343
+        width: 258
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2fc4cb69a499f10800000000000000
+      internalID: 2276933097877205681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1551
+        width: 65
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e292c94c805f45a0800000000000000
+      internalID: -6534915970828168476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_45
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1569
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b716eafe2c8f41c0800000000000000
+      internalID: -4517237767823550542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_46
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1569
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7d286a0e2f968c0800000000000000
+      internalID: -4005403346889156647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_47
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1487
+        width: 17
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49355d30b4aa76ad0800000000000000
+      internalID: -2709009411676482668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_48
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1553
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c25968fef4f83910800000000000000
+      internalID: 1817471825570517698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_49
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1487
+        width: 16
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af19afdbddb05a1f0800000000000000
+      internalID: -1034407492408667654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_50
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1553
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb8d83c008c5ddb0800000000000000
+      internalID: -4767684724895413304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_51
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1525
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ce0151639a06c20800000000000000
+      internalID: 3197741785179810830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_52
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1553
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac794e14fb6c884e0800000000000000
+      internalID: -1979113511482779702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1487
+        width: 65
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9f3fd192c6cee70800000000000000
+      internalID: 9145803867134622162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_54
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1524
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d1b3201d100d520800000000000000
+      internalID: 2724679771756371272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_55
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1520
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b5ad88413541050800000000000000
+      internalID: 5770328370228910992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_56
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1509
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82684575e2d4b3c70800000000000000
+      internalID: 8951833545757984296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_57
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1508
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bd20aa48a58cfd0800000000000000
+      internalID: -2321506082074993870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_58
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1504
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4847db153917f0b0800000000000000
+      internalID: -5695055487895648177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_59
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1493
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abed4c1de20f4880800000000000000
+      internalID: -8624671543985837146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_60
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1492
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b501474f81c05ad0800000000000000
+      internalID: -2715457754184481357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_61
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1488
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa08a050724329d0800000000000000
+      internalID: -2800321493137356034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_62
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1477
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23771e0508546620800000000000000
+      internalID: 2766432849846825770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_63
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1476
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df118389f9444e820800000000000000
+      internalID: 2946555508451447293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_64
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1472
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dacdd6801205ad0800000000000000
+      internalID: -2715634255217775232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1391
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23634194aec14bd00800000000000000
+      internalID: 987446010874967602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_66
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1407
+        width: 16
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c251527ba5c8ea70800000000000000
+      internalID: 8856546007372092100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_67
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1439
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4c73842822cfe20800000000000000
+      internalID: 3385618962828477678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_68
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1423
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e53ecabd93a9da0800000000000000
+      internalID: -5937369543073374710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_69
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1407
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4786bda556d298a10800000000000000
+      internalID: 1912109430134761588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1359
+        width: 177
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7ada38160b37900800000000000000
+      internalID: 681081901530589154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1327
+        width: 177
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51255a7ef38c6f510800000000000000
+      internalID: 1582672495862174229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1295
+        width: 177
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03280665f2deedc50800000000000000
+      internalID: 6692046883887546928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_73
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1279
+        width: 49
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1e6c0947d13a840800000000000000
+      internalID: 5234059578417013195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_74
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1279
+        width: 49
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145a08d49c8fa14f0800000000000000
+      internalID: -857099235588266687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_75
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1199
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a7b06a67bcb98c0800000000000000
+      internalID: -3991372934281463267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1263
+        width: 49
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196af7c2601f94ec0800000000000000
+      internalID: -3582067019777857903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_77
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1263
+        width: 49
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e498ad744ed0c03f0800000000000000
+      internalID: -933355748663326386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_78
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1248
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64466883a39bb5650800000000000000
+      internalID: 6222770969850045510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_79
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1248
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a720a792ec7ca7990800000000000000
+      internalID: -7387372550474825094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1247
+        width: 49
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea86460703d96990800000000000000
+      internalID: -7392145286228440350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1232
+        width: 49
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e44311d0a86c7460800000000000000
+      internalID: 7240777340816671970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_82
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1247
+        width: 49
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4162516491576c0800000000000000
+      internalID: -4146380093131451196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_83
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1232
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5236d0de92d5ea3a0800000000000000
+      internalID: -6652277164927524059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1216
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8b226f3d099c9d0800000000000000
+      internalID: -2753510457118377768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_85
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1215
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc42958174c84dad0800000000000000
+      internalID: -2678361641399540533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_86
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1216
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc80fc997aea8fc60800000000000000
+      internalID: 7852217985183713484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_87
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1215
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f75fcc9f5d940e20800000000000000
+      internalID: 3315948259629815793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_88
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1215
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f5ca4c3a8d09950800000000000000
+      internalID: 6453896463912820570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_89
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fa51d5a2f62d460800000000000000
+      internalID: 7264991376643043181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_90
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1199
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813969f8e115fb5b0800000000000000
+      internalID: -5350468640592981224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_91
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1200
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce07fbafe3dab62f0800000000000000
+      internalID: -978498008016523028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_92
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1199
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a71a086347b14010800000000000000
+      internalID: 1171418878229223337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_93
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1183
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92f4f7e6827164b0800000000000000
+      internalID: -5448948150398815590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_94
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1183
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51480fcffb9ad180800000000000000
+      internalID: -9089781374901534374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_95
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1183
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f6275b50a5a9f50800000000000000
+      internalID: 6888917560582107036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_96
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1183
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6413e5bde84aedf0800000000000000
+      internalID: -150227451767483282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_97
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1183
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1fc24b367d0cf50800000000000000
+      internalID: 6899751452356178344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_98
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1183
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f20f5c7654726a0800000000000000
+      internalID: -6474129627316998247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 511
+        width: 961
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683516461a9f1cc20800000000000000
+      internalID: 3225133279743136646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 503
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a671b760ab437540800000000000000
+      internalID: 5004426763245287073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_101
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 503
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7985691d58f4f00800000000000000
+      internalID: 1103247568946108363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_102
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 503
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62af58d6d33c920f0800000000000000
+      internalID: -1141166361963791834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_103
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 503
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e57457ecd83b330800000000000000
+      internalID: 3725477234635923044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_104
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 503
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0e3f803f8ccda30800000000000000
+      internalID: 4241485895228973243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_105
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 503
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745f98dc993957890800000000000000
+      internalID: -7460894918881708729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_106
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 471
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f275eee4929bbe50800000000000000
+      internalID: 6826210828570948340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_107
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 439
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb92919ecab99b10800000000000000
+      internalID: 1988826106829118391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_108
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 439
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12975dba8225b2ed0800000000000000
+      internalID: -2437764438655928031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_109
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 439
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdae2f07df0d66410800000000000000
+      internalID: 1470092115323316956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_110
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 439
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d757f23001c257430800000000000000
+      internalID: 3779975909531940221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_111
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 439
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4f7c1e0de9f3c50800000000000000
+      internalID: 6647206195000505505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_112
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 439
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60b878b10c016170800000000000000
+      internalID: 8169824400556208239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 407
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3609af52d78953b0800000000000000
+      internalID: -5523234130375408069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_114
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 375
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1ee8c5f2f2a8ea0800000000000000
+      internalID: -5869827283861184077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_115
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 375
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db4aed6cda6f63f0800000000000000
+      internalID: -905387505108759595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_116
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 375
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f11f1c1c39ddab0800000000000000
+      internalID: -4981663152410124428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_117
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 375
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f760c89601594ddb0800000000000000
+      internalID: -4768022207755712897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_118
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 375
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ff60bc25ca5a320800000000000000
+      internalID: 2568648634078265197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_119
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 375
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501c01f098ffc2a20800000000000000
+      internalID: 3039084812696600837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 343
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98aafcbbaeb5d5290800000000000000
+      internalID: -7900057107606558071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_121
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 311
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3552ac1c9b21cc00800000000000000
+      internalID: 919063748455585085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_122
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 311
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc892d2a7ebb74c0800000000000000
+      internalID: -4288624788187280143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_123
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 311
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d88deb20a9687840800000000000000
+      internalID: 5222039904588761299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_124
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 311
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38055cb8d5a4476f0800000000000000
+      internalID: -687843077443465085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_125
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 311
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5716006eabd325410800000000000000
+      internalID: 1464300701780828533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_126
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 311
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2305a5296676b610800000000000000
+      internalID: 1636625708570968877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_127
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 279
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b436ba410349bc0800000000000000
+      internalID: -3777341322124113030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 247
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96a5bfe068424530800000000000000
+      internalID: 3837709413648803483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_129
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 247
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474af92b546b2a6b0800000000000000
+      internalID: -5286462602113735564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_130
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 247
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b412db3099762a900800000000000000
+      internalID: 694231199458861387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_131
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 247
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353c6e5deed5160c0800000000000000
+      internalID: -4584279665314184365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_132
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 247
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb867d1653cd8ad30800000000000000
+      internalID: 4443043154233878718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_133
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 247
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1666509b932e2cb0800000000000000
+      internalID: -4886929394601925090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_134
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d64055b81d866a0800000000000000
+      internalID: -6455679669478593183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_135
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 183
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c66ab7cb23a59a0800000000000000
+      internalID: -6243622148286026628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_136
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 183
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20db16eea4b189b0800000000000000
+      internalID: -5079580241419317206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_137
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 183
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854bbed7531a03120800000000000000
+      internalID: 2391588653251671128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_138
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 183
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb4c75f0a69a50a0800000000000000
+      internalID: -6892030661679625282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_139
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 183
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0884a1cf234a64730800000000000000
+      internalID: 3983051459340683392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_140
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 183
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11062d2c8611dea40800000000000000
+      internalID: 5398990669929930769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_141
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 151
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d9f5851b1829840800000000000000
+      internalID: 5229384716022422846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_142
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c430cf057dccd40800000000000000
+      internalID: 5606092378994854973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_143
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 119
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdf5180b22882000800000000000000
+      internalID: 11402120399289841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_144
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 119
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f02dc0592d6eae0800000000000000
+      internalID: -1520296286583910611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_145
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 119
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da51b83fd9e5cdf20800000000000000
+      internalID: 3448735447147812269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_146
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 119
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb0fa1ce50ceb320800000000000000
+      internalID: 2575707550111435720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_147
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 119
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1777d62409f503d50800000000000000
+      internalID: 6714972117603809137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_148
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 87
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1781a8cff057fd140800000000000000
+      internalID: 4746641243793660017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_149
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 55
+        width: 65
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edc46ba273e68680800000000000000
+      internalID: -8753058744106693146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_150
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 55
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01fe6165db297c70800000000000000
+      internalID: 8969248328347742479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_151
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 55
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf562e96ff806b60800000000000000
+      internalID: 7737342449200553910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_152
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 55
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed93bc3dc51d52bb0800000000000000
+      internalID: -4961329217858225698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_153
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 55
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36545831bbb416820800000000000000
+      internalID: 2909690101116519779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_154
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 55
+        width: 66
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3247b61b5b892c60800000000000000
+      internalID: 7793913853480747583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kenney_16x16_155
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 481
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621c4547f046ae810800000000000000
+      internalID: 1795357418999562534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kenney_16x16_0: -4303191543979922049
+      kenney_16x16_1: -7889619034694629360
+      kenney_16x16_10: 1695038689121294642
+      kenney_16x16_100: 5004426763245287073
+      kenney_16x16_101: 1103247568946108363
+      kenney_16x16_102: -1141166361963791834
+      kenney_16x16_103: 3725477234635923044
+      kenney_16x16_104: 4241485895228973243
+      kenney_16x16_105: -7460894918881708729
+      kenney_16x16_106: 6826210828570948340
+      kenney_16x16_107: 1988826106829118391
+      kenney_16x16_108: -2437764438655928031
+      kenney_16x16_109: 1470092115323316956
+      kenney_16x16_11: 1788808190606465998
+      kenney_16x16_110: 3779975909531940221
+      kenney_16x16_111: 6647206195000505505
+      kenney_16x16_112: 8169824400556208239
+      kenney_16x16_113: -5523234130375408069
+      kenney_16x16_114: -5869827283861184077
+      kenney_16x16_115: -905387505108759595
+      kenney_16x16_116: -4981663152410124428
+      kenney_16x16_117: -4768022207755712897
+      kenney_16x16_118: 2568648634078265197
+      kenney_16x16_119: 3039084812696600837
+      kenney_16x16_12: 2873704073066350491
+      kenney_16x16_120: -7900057107606558071
+      kenney_16x16_121: 919063748455585085
+      kenney_16x16_122: -4288624788187280143
+      kenney_16x16_123: 5222039904588761299
+      kenney_16x16_124: -687843077443465085
+      kenney_16x16_125: 1464300701780828533
+      kenney_16x16_126: 1636625708570968877
+      kenney_16x16_127: -3777341322124113030
+      kenney_16x16_128: 3837709413648803483
+      kenney_16x16_129: -5286462602113735564
+      kenney_16x16_13: 3806202732038423263
+      kenney_16x16_130: 694231199458861387
+      kenney_16x16_131: -4584279665314184365
+      kenney_16x16_132: 4443043154233878718
+      kenney_16x16_133: -4886929394601925090
+      kenney_16x16_134: -6455679669478593183
+      kenney_16x16_135: -6243622148286026628
+      kenney_16x16_136: -5079580241419317206
+      kenney_16x16_137: 2391588653251671128
+      kenney_16x16_138: -6892030661679625282
+      kenney_16x16_139: 3983051459340683392
+      kenney_16x16_14: -9012824462840355300
+      kenney_16x16_140: 5398990669929930769
+      kenney_16x16_141: 5229384716022422846
+      kenney_16x16_142: 5606092378994854973
+      kenney_16x16_143: 11402120399289841
+      kenney_16x16_144: -1520296286583910611
+      kenney_16x16_145: 3448735447147812269
+      kenney_16x16_146: 2575707550111435720
+      kenney_16x16_147: 6714972117603809137
+      kenney_16x16_148: 4746641243793660017
+      kenney_16x16_149: -8753058744106693146
+      kenney_16x16_15: -2482753342348217364
+      kenney_16x16_150: 8969248328347742479
+      kenney_16x16_151: 7737342449200553910
+      kenney_16x16_152: -4961329217858225698
+      kenney_16x16_153: 2909690101116519779
+      kenney_16x16_154: 7793913853480747583
+      kenney_16x16_155: 1795357418999562534
+      kenney_16x16_16: -5966088288873701882
+      kenney_16x16_17: -8693242499381017641
+      kenney_16x16_18: -1622992229011393904
+      kenney_16x16_19: 7572977846990364637
+      kenney_16x16_2: -5363122318912848018
+      kenney_16x16_20: -4185680871647544745
+      kenney_16x16_21: 7330796945660231388
+      kenney_16x16_22: 8274078367926188178
+      kenney_16x16_23: -3013820661303367104
+      kenney_16x16_24: 8476294103152075439
+      kenney_16x16_25: -1146862603747179241
+      kenney_16x16_26: -1085038243515597073
+      kenney_16x16_27: -8997564346665002225
+      kenney_16x16_28: 5268426654288066297
+      kenney_16x16_29: 6402170886999628908
+      kenney_16x16_3: 2037656698929833510
+      kenney_16x16_30: -9012703113450004083
+      kenney_16x16_31: 6958790835591801704
+      kenney_16x16_32: 3594998428167072618
+      kenney_16x16_33: -1663527430413250967
+      kenney_16x16_34: 5158016410756922297
+      kenney_16x16_35: 4958827319657827308
+      kenney_16x16_36: -4401246105725813348
+      kenney_16x16_37: 8131214317437500772
+      kenney_16x16_38: 3192952788768359340
+      kenney_16x16_39: 7890374194014574226
+      kenney_16x16_4: 3115883903956806107
+      kenney_16x16_40: 7985739328734238366
+      kenney_16x16_41: -6527959513140841325
+      kenney_16x16_42: 2474001161906564773
+      kenney_16x16_43: 2276933097877205681
+      kenney_16x16_44: -6534915970828168476
+      kenney_16x16_45: -4517237767823550542
+      kenney_16x16_46: -4005403346889156647
+      kenney_16x16_47: -2709009411676482668
+      kenney_16x16_48: 1817471825570517698
+      kenney_16x16_49: -1034407492408667654
+      kenney_16x16_5: 6840579267667992027
+      kenney_16x16_50: -4767684724895413304
+      kenney_16x16_51: 3197741785179810830
+      kenney_16x16_52: -1979113511482779702
+      kenney_16x16_53: 9145803867134622162
+      kenney_16x16_54: 2724679771756371272
+      kenney_16x16_55: 5770328370228910992
+      kenney_16x16_56: 8951833545757984296
+      kenney_16x16_57: -2321506082074993870
+      kenney_16x16_58: -5695055487895648177
+      kenney_16x16_59: -8624671543985837146
+      kenney_16x16_6: 5794804880512316014
+      kenney_16x16_60: -2715457754184481357
+      kenney_16x16_61: -2800321493137356034
+      kenney_16x16_62: 2766432849846825770
+      kenney_16x16_63: 2946555508451447293
+      kenney_16x16_64: -2715634255217775232
+      kenney_16x16_65: 987446010874967602
+      kenney_16x16_66: 8856546007372092100
+      kenney_16x16_67: 3385618962828477678
+      kenney_16x16_68: -5937369543073374710
+      kenney_16x16_69: 1912109430134761588
+      kenney_16x16_7: 8518347961001800616
+      kenney_16x16_70: 681081901530589154
+      kenney_16x16_71: 1582672495862174229
+      kenney_16x16_72: 6692046883887546928
+      kenney_16x16_73: 5234059578417013195
+      kenney_16x16_74: -857099235588266687
+      kenney_16x16_75: -3991372934281463267
+      kenney_16x16_76: -3582067019777857903
+      kenney_16x16_77: -933355748663326386
+      kenney_16x16_78: 6222770969850045510
+      kenney_16x16_79: -7387372550474825094
+      kenney_16x16_8: 309220954627302748
+      kenney_16x16_80: -7392145286228440350
+      kenney_16x16_81: 7240777340816671970
+      kenney_16x16_82: -4146380093131451196
+      kenney_16x16_83: -6652277164927524059
+      kenney_16x16_84: -2753510457118377768
+      kenney_16x16_85: -2678361641399540533
+      kenney_16x16_86: 7852217985183713484
+      kenney_16x16_87: 3315948259629815793
+      kenney_16x16_88: 6453896463912820570
+      kenney_16x16_89: 7264991376643043181
+      kenney_16x16_9: -1730833230085635986
+      kenney_16x16_90: -5350468640592981224
+      kenney_16x16_91: -978498008016523028
+      kenney_16x16_92: 1171418878229223337
+      kenney_16x16_93: -5448948150398815590
+      kenney_16x16_94: -9089781374901534374
+      kenney_16x16_95: 6888917560582107036
+      kenney_16x16_96: -150227451767483282
+      kenney_16x16_97: 6899751452356178344
+      kenney_16x16_98: -6474129627316998247
+      kenney_16x16_99: 3225133279743136646
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
